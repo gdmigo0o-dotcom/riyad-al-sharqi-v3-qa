@@ -1,0 +1,21 @@
+{# Native category data and merchant links remain the source of navigation. #}
+<section component-id="{{ componentId }}" data-testid="store-home-main-links" class="s-block s-block--categories ras-categories container">
+  <div class="ras-section-heading">
+    <h2>{{ component.title|default(trans('blocks.ras.shop_categories')) }}</h2>
+    <p>{{ component.description|default(trans('blocks.ras.category_description')) }}</p>
+  </div>
+  <div class="ras-category-grid">
+    {% if component.show_cats %}
+      {% for cat in component.categories %}
+        <a href="{{ cat.url }}" class="ras-category-card">
+          {% if cat.image %}<img src="{{ cat.image }}" width="220" height="136" alt="{{ cat.name }}" loading="lazy">{% else %}<div class="ras-category-icon"><i class="{{ cat.icon }}" aria-hidden="true"></i></div>{% endif %}
+          <h3>{{ cat.name }}</h3>{% if cat.description %}<p class="ras-category-caption">{{ cat.description }}</p>{% endif %}<span class="ras-category-arrow" aria-hidden="true"><svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#arrow"></use></svg></span>
+        </a>
+      {% endfor %}
+    {% else %}
+      {% for item in component.links %}
+        {% if item.title %}<a href="{{ item.url }}" class="ras-category-card">{% if item.image %}<img src="{{ item.image }}" width="220" height="136" alt="" loading="lazy">{% else %}<div class="ras-category-icon"><i class="{{ item.icon }}" aria-hidden="true"></i></div>{% endif %}<h3>{{ item.title }}</h3>{% if item.description %}<p class="ras-category-caption">{{ item.description }}</p>{% endif %}<span class="ras-category-arrow" aria-hidden="true"><svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#arrow"></use></svg></span></a>{% endif %}
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>

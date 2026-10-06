@@ -1,0 +1,91 @@
+{
+  "blocks": {
+    "header": {
+      "cart": "السلة",
+      "main_menu": "القائمة الرئيسية"
+    },
+    "appBanner": {
+      "download_now": "حمله الان"
+    },
+    "ras": {
+      "brand_tagline": "للطباعة والدعاية والإعلان",
+      "wishlist": "المفضلة",
+      "quality": "جودة عالية",
+      "fast": "تنفيذ سريع",
+      "price": "أسعار تنافسية",
+      "browse": "تصفح المنتجات",
+      "shop_categories": "تسوق حسب القسم",
+      "category_description": "كل احتياجات الطباعة والدعاية في مكان واحد",
+      "discover": "اكتشف المزيد",
+      "guide_detail_0": "المقاسات",
+      "guide_detail_1": "دقة الملفات",
+      "guide_detail_2": "الصيغ المقبولة",
+      "guide_detail_3": "نظام الألوان",
+      "hero_title": "اطبع فكرتك\nباحترافية",
+      "hero_description": "حلول طباعة متكاملة للأفراد والشركات بجودة عالية وتشطيبات متنوعة",
+      "service_upload": "رفع ملفات الطباعة بسهولة",
+      "service_order": "إمكانية الطلب أونلاين",
+      "service_design": "خدمة تصميم احترافية",
+      "service_payment": "دفع آمن ومتعدد الوسائل",
+      "service_support": "دعم فني ومتابعة مستمرة",
+      "service_delivery": "توصيل لجميع مناطق المملكة",
+      "mobile_fast": "تنفيذ سريع",
+      "mobile_quality": "جودة عالية",
+      "mobile_delivery": "توصيل لكل المناطق",
+      "mobile_price": "أسعار تنافسية",
+      "category_office": "المطبوعات المكتبية",
+      "category_office_description": "سندات · فواتير · أظرف",
+      "category_business": "المطبوعات التجارية",
+      "category_business_description": "كروت · بروشورات · فلايرات",
+      "category_stickers": "الملصقات والاستيكرات",
+      "category_stickers_description": "استيكرات ورقية وشفافة",
+      "category_packaging": "التغليف والعلب",
+      "category_packaging_description": "علب منتجات · علب هدايا",
+      "category_gifts": "الهدايا الدعائية",
+      "category_gifts_description": "منتجات مخصصة بشعارك",
+      "category_laser": "القص والحفر بالليزر",
+      "category_laser_description": "أكريليك · خشب · MDF",
+      "category_signage": "الدعاية والإعلان",
+      "category_signage_description": "بنرات · لوحات · رول أب",
+      "guide_title": "دليل تجهيز ملفات الطباعة",
+      "guide_description": "لضمان أفضل جودة وأسرع تنفيذ لطلبك",
+      "guide_button": "عرض الدليل الكامل",
+      "business_title": "حلول متكاملة",
+      "business_highlight": "للشركات والمؤسسات",
+      "business_description": "عقود توريد · كميات كبيرة · أسعار خاصة",
+      "business_button": "اطلب عرض سعر",
+      "quantity": "الكمية",
+      "remove_cart": "إزالة من السلة",
+      "toggle_wishlist": "إضافة إلى المفضلة أو إزالتها",
+      "remove_wishlist": "إزالة من المفضلة",
+      "share": "مشاركة المنتج",
+      "sidebar": "القائمة الجانبية",
+      "category_menu": "قائمة الأقسام",
+      "footer": "تذييل الصفحة",
+      "javascript_required": "لتشغيل جميع وظائف المتجر، يرجى تفعيل JavaScript في المتصفح."
+    },
+    "footer": {
+      "pages_links": "روابط مهمة"
+    }
+  },
+  "pages": {
+    "cart": {
+      "cart_options": "خيارات السلة"
+    },
+    "products": {
+      "barcode": "الباركود"
+    },
+    "order": {
+      "can_edit_or_delete_your_review_within": "يمكنك تعديل أو حذف تقييمك خلال",
+      "edit_period_ended": "تم انتهاء المدة المحددة لتعديل التقييم",
+      "delete_period_ended": "تم انتهاء المدة المحددة لحذف التقييم",
+      "days_since_added": "أيام من إضافته",
+      "option_name": "الخيار",
+      "option_content": "المحتوى"
+    }
+  },
+  "common": {
+    "bank_offer_sub_title_multiple": "ادفع قيمة مشترياتك عبر أحد البطاقات البنكة التالية واحصل على الخصم المحدد",
+    "bank_offer_sub_title_single": "ادفع قيمة مشترياتك عبر أحد بطاقات بنك :bank_name واحصل على خصم بنسبة "
+  }
+}

@@ -1,0 +1,20 @@
+{#
+| Variable         | Type       | Description                                                         |
+|------------------|------------|---------------------------------------------------------------------|
+| page             | object     |                                                                     |
+| page.title       | string     | *could be html                                                      |
+| page.slug        | string     | ex: "cat.show"                                                      |
+#}
+{% extends "layouts.master" %}
+{% block content %}
+    <div class="ras-home">
+      {% if theme.settings.get('ras_reference_home', true) %}
+        {% include 'components.home.ras-reference-layout' %}
+      {% endif %}
+      <div id="ras-products">{% component home %}</div>
+      <span id="ras-home-content" class="sr-only">{{ trans('blocks.ras.browse') }}</span>
+    </div>
+{% endblock %}
+{% block scripts %}
+    <script defer src="{{ 'home.js' | asset }}"></script>
+{% endblock %}

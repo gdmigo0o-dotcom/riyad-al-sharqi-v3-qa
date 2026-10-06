@@ -1,0 +1,91 @@
+{
+  "blocks": {
+    "header": {
+      "cart": "Cart",
+      "main_menu": "Main menu"
+    },
+    "appBanner": {
+      "download_now": "download now"
+    },
+    "ras": {
+      "brand_tagline": "Printing, advertising & branding",
+      "wishlist": "Wishlist",
+      "quality": "High quality",
+      "fast": "Fast turnaround",
+      "price": "Competitive prices",
+      "browse": "Browse products",
+      "shop_categories": "Shop by category",
+      "category_description": "All your printing and branding needs in one place",
+      "discover": "Discover more",
+      "guide_detail_0": "Dimensions",
+      "guide_detail_1": "Resolution",
+      "guide_detail_2": "File formats",
+      "guide_detail_3": "Color mode",
+      "hero_title": "Print your ideas\nProfessionally",
+      "hero_description": "Complete printing solutions for individuals and businesses, with quality finishes",
+      "service_upload": "Upload print files easily",
+      "service_order": "Order online",
+      "service_design": "Professional design service",
+      "service_payment": "Secure payment options",
+      "service_support": "Dedicated customer support",
+      "service_delivery": "Delivery across Saudi Arabia",
+      "mobile_fast": "Fast turnaround",
+      "mobile_quality": "High quality",
+      "mobile_delivery": "Delivery nationwide",
+      "mobile_price": "Competitive prices",
+      "category_office": "Office Printing",
+      "category_office_description": "Receipts · Invoices · Envelopes",
+      "category_business": "Commercial Printing",
+      "category_business_description": "Cards · Brochures · Flyers",
+      "category_stickers": "Stickers & Labels",
+      "category_stickers_description": "Paper and transparent stickers",
+      "category_packaging": "Packaging & Boxes",
+      "category_packaging_description": "Product boxes · Gift boxes",
+      "category_gifts": "Promotional Gifts",
+      "category_gifts_description": "Products customized with your logo",
+      "category_laser": "Laser Cutting & Engraving",
+      "category_laser_description": "Acrylic · Wood · MDF",
+      "category_signage": "Signs & Advertising",
+      "category_signage_description": "Banners · Signs · Roll-ups",
+      "guide_title": "Print file preparation guide",
+      "guide_description": "Prepare your files for quality printing and fast turnaround",
+      "guide_button": "Read the complete guide",
+      "business_title": "Complete solutions",
+      "business_highlight": "For businesses",
+      "business_description": "Supply contracts · Bulk orders · Special rates",
+      "business_button": "Request a quote",
+      "quantity": "Quantity",
+      "remove_cart": "Remove from cart",
+      "toggle_wishlist": "Add to or remove from wishlist",
+      "remove_wishlist": "Remove from wishlist",
+      "share": "Share product",
+      "sidebar": "Sidebar",
+      "category_menu": "Categories menu",
+      "footer": "Footer",
+      "javascript_required": "Enable JavaScript in your browser to use all store features."
+    },
+    "footer": {
+      "pages_links": "Important links"
+    }
+  },
+  "pages": {
+    "cart": {
+      "cart_options": "Cart Options"
+    },
+    "products": {
+      "barcode": "Barcode"
+    },
+    "order": {
+      "can_edit_or_delete_your_review_within": "You can edit or delete your review within",
+      "edit_period_ended": "The period to edit the review has ended",
+      "delete_period_ended": "The period to delete the review has ended",
+      "days_since_added": "days since it was added",
+      "option_name": "Option name",
+      "option_content": "Content"
+    }
+  },
+  "common": {
+    "bank_offer_sub_title_multiple": "Pay for your purchases via one of the following bank cards and get the specified discount",
+    "bank_offer_sub_title_single": "Pay for your purchases via :bank_name bank card and get discount"
+  }
+}

@@ -1,0 +1,163 @@
+{% set ras_logo = theme.settings.get('ras_logo') %}
+{% set ras_use_reference = theme.settings.get('ras_reference_assets', true) %}
+
+{#
+  Riyad Al Sharqi — Premium Corporate Header V3
+  Salla Twilight / Twig
+  Preserves native Salla components and test IDs.
+#}
+
+{% set important_links = theme.settings.get('important_links') %}
+
+<header data-testid="store-header" class="store-header ras-header">
+
+  {# Mobile delivery announcement #}
+  <div class="lg:hidden ras-delivery-mobile">
+    <salla-bullet-delivery-tag></salla-bullet-delivery-tag>
+  </div>
+
+  {# Corporate utility bar #}
+  <div class="top-navbar ras-utility-bar">
+    <div class="container ras-utility-inner">
+
+      <div class="ras-utility-start">
+
+        {% if important_links %}
+          <salla-menu
+            data-testid="store-header-topnav"
+            source="footer"
+            topnav>
+          </salla-menu>
+        {% endif %}
+
+        {% if store.settings.is_multilingual or store.settings.currencies_enabled %}
+          <div class="header-buttons ras-localization">
+            <salla-localization-modal
+              data-testid="store-header-localization"
+              show-trigger>
+            </salla-localization-modal>
+          </div>
+        {% endif %}
+
+        <div class="hidden lg:block ras-delivery-desktop">
+          <salla-bullet-delivery-tag></salla-bullet-delivery-tag>
+        </div>
+
+        {% if store.scope %}
+          <button
+            type="button"
+            class="btn--rounded-gray ras-branch-btn"
+            onclick="salla.event.dispatch('scopes::open', {'mode': 'default'})">
+            <i class="sicon-location"></i>
+            <span>{{ store.scope.name }}</span>
+          </button>
+        {% endif %}
+
+      </div>
+
+      <div class="ras-utility-end">
+        <salla-contacts
+          data-testid="store-header-contacts"
+          is-header>
+        </salla-contacts>
+      </div>
+
+    </div>
+  </div>
+
+  {# Main corporate header #}
+  <div id="mainnav" class="main-nav-container ras-mainnav bg-white">
+
+    <div class="inner bg-inherit w-full">
+      <div class="container">
+
+        <div class="ras-main-row">
+
+          {# Brand and mobile menu #}
+          <div class="ras-brand-group">
+
+            <a
+              data-testid="store-header-mobile-toggle"
+              class="lg:hidden mburger mburger--collapse ras-menu-toggle"
+              href="#mobile-menu"
+              aria-label="{{ trans('blocks.header.main_menu') }}">
+              <svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#menu"></use></svg>
+            </a>
+
+            <a
+              data-testid="store-header-logo"
+              class="navbar-brand ras-brand"
+              href="{{ store.url }}">
+
+              <img
+                fetchpriority="high"
+                loading="eager"
+                src="{% if ras_logo %}{{ ras_logo|cdn(175) }}{% elseif ras_use_reference %}{{ 'images/ras-reference/logo.png'|asset }}{% else %}{{ store.logo|cdn(175) }}{% endif %}"
+                alt="{{ store.name }}">
+              <span class="ras-brand-text">
+                <strong>{{ store.name }}</strong>
+                <small>{{ theme.settings.get('ras_brand_tagline')|default(trans('blocks.ras.brand_tagline')) }}</small>
+              </span>
+              {% if is_page('index') %}
+                <h1 class="sr-only">{{ store.name }}</h1>
+              {% else %}
+                <h2 class="sr-only">{{ store.name }}</h2>
+              {% endif %}
+
+            </a>
+          </div>
+
+          {# Main search #}
+          <div class="header-search ras-search">
+            <salla-search
+              data-testid="store-header-search"
+              inline
+              oval
+              height="44">
+            </salla-search>
+          </div>
+
+          {# Native account, wishlist and cart #}
+          <div class="ras-actions">
+
+            <div class="ras-account">
+              <salla-user-menu
+                data-testid="store-header-user-menu"
+                avatar-only
+                show-header
+                show-trigger>
+              </salla-user-menu>
+            </div>
+
+            <a class="ras-wishlist" href="{{ link('account/wishlist') }}" aria-label="{{ trans('blocks.ras.wishlist') }}">
+              <svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#heart"></use></svg>
+              <span>{{ trans('blocks.ras.wishlist') }}</span>
+            </a>
+
+            <div class="ras-cart">
+              <salla-cart-summary
+                data-testid="store-header-cart">
+                <svg slot="icon" class="header-btn__icon ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#cart"></use></svg>
+              </salla-cart-summary>
+            </div>
+
+          </div>
+
+        </div>
+
+        {# Category navigation #}
+        <nav
+          class="ras-category-row"
+          aria-label="{{ trans('blocks.ras.shop_categories') }}">
+
+          <div class="ras-category-content">
+            <custom-main-menu></custom-main-menu>
+          </div>
+
+        </nav>
+
+      </div>
+    </div>
+  </div>
+
+</header>

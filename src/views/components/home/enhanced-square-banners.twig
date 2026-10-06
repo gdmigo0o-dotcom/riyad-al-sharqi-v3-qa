@@ -1,0 +1,10 @@
+<section component-id="{{ componentId }}" data-testid="store-home-square-banners" class="s-block s-block--banners ras-promotions container">
+  <div class="ras-promotion-grid">
+    {% for banner in component.banners %}
+      <a href="{{ banner.url|default('#ras-home-content') }}" class="ras-promotion">
+        <img src="{{ banner.image }}" alt="" width="600" height="260" loading="lazy">
+        <div class="ras-promotion-content"><h3>{{ banner.title }}{% if banner.highlight %}<span>{{ banner.highlight }}</span>{% endif %}</h3><p>{{ banner.description }}</p>{% if banner.guide %}<div class="ras-promotion-details" aria-hidden="true">{% for detail in [{icon:'file',label:trans('blocks.ras.guide_detail_0')},{icon:'settings',label:trans('blocks.ras.guide_detail_1')},{icon:'card',label:trans('blocks.ras.guide_detail_2')},{icon:'palette',label:trans('blocks.ras.guide_detail_3')}] %}<span><svg class="ras-icon"><use href="{{ 'images/ras-icons.svg'|asset }}#{{ detail.icon }}"></use></svg>{{ detail.label }}</span>{% endfor %}</div>{% endif %}<span class="ras-button">{{ banner.button_text|default(trans('blocks.ras.discover')) }}<svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#arrow"></use></svg></span></div>
+      </a>
+    {% endfor %}
+  </div>
+</section>

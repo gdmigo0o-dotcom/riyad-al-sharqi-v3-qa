@@ -1,0 +1,32 @@
+{# Existing merchant-configured slides; keep native Salla slider behavior. #}
+<section component-id="{{ componentId }}" data-testid="store-home-slider" class="s-block s-block--hero-slider ras-hero container">
+  <salla-slider id="main-slider-{{ position }}" auto-play static-when-single pagination type="fullwidth"
+    {% if component.slides|length <= 1 %}show-controls="false"{% endif %}>
+    <div slot="items">
+      {% for slide in component.slides %}
+        <div class="swiper-slide ras-hero-slide">
+          <img class="ras-hero-image{% if not slide.image or slide.reference_artwork %} ras-hero-image--reference{% endif %}" src="{{ slide.image|default('images/ras-reference/hero-artwork.png'|asset) }}" alt="" {% if loop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} width="1200" height="440">
+          {% if not slide.without_overlay %}<div class="ras-hero-shade" aria-hidden="true"></div>{% endif %}
+          <div class="ras-hero-content">
+            <h2>
+              {% set title_lines = slide.title|split('\n') %}
+              {% if title_lines|length == 1 %}
+                {% set title_words = slide.title|split(' ') %}
+                {% for word in title_words %}{% if loop.last and title_words|length > 1 %}<br><span class="ras-hero-accent">{{ word }}</span>{% else %}{{ word }} {% endif %}{% endfor %}
+              {% else %}
+                {% for title_line in title_lines %}{% if not loop.first %}<br>{% endif %}{% if loop.last and title_lines|length > 1 %}<span class="ras-hero-accent">{{ title_line }}</span>{% else %}{{ title_line }}{% endif %}{% endfor %}
+              {% endif %}
+            </h2>
+            <p>{{ slide.description }}</p>
+            <ul class="ras-hero-benefits">
+              <li><svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#diamond"></use></svg>{{ trans('blocks.ras.quality') }}</li>
+              <li><svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#flash"></use></svg>{{ trans('blocks.ras.fast') }}</li>
+              <li><svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#coins"></use></svg>{{ trans('blocks.ras.price') }}</li>
+            </ul>
+            <a class="ras-button" href="{{ slide.url|default('#ras-home-content') }}">{{ slide.button_text|default(trans('blocks.ras.browse')) }}<svg class="ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#arrow"></use></svg></a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </salla-slider>
+</section>

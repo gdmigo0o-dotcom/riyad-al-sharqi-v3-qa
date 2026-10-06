@@ -1,0 +1,401 @@
+/*
+ * IMPORTANT NOTE: Theme based on Tailwindcss but for the purpose of simplifing the DOM we use
+ * tailwind classes with @apply directive in the SCSS files
+*/
+
+/**
+ * SETTINGS
+ * Tailwind.............Import tailwind.
+ * Fonts................Any font files.
+ * Global...............Project-specific, globally available variables.
+ * Breakpoints..........Mixins and variables for responsive styles.
+ *
+ * GENERIC
+ * Common...............All commn styles and assistan classes and common style fixes
+ * Reset................Reset specific elements to make them easier to style in other contexts.
+ * Animations...........Some of animations from anime.css
+ * Lazyload.............Lazyload placeholder styles
+ * RTL..................Specific styles for RTL.
+ * LTR..................Specific styles for LTR.
+ *
+ * ELEMENTS
+ * Forms................Element-level form styling.
+ * Buttons..............Specific styles for buttons.
+ * Radio................Specific styles for custom radio button.
+ * Radio Images.........Specific styles for radio images, used in product options.
+ *
+ * COMPONENTS
+ * Header...............Specific styles for header styles.
+ * Footer...............Specific styles for footer styles.
+ * Menu.................Specific styles for main menu and mobile menu styles.
+ * User Menu............Specific styles for user menu dropdown.
+ * User Pages...........Specific styles for user pages like profile, notifications, orders...
+ * Home Blocks..........Specific styles for home blocks.
+ * Slider...............Specific styles for sliders.
+ * Product..............Specific styles for single product page and it's elements.
+ * Brands...............Specific styles for brands page.
+ * Placeholder..........Specific styles for no content placeholders.
+ * Gifting..............Specific styles for gifting system.
+ * Loyalty..............Specific styles for loyalty system.
+ *
+ * UTILITIES
+ * Chat Bots............Specific styles for chats bots widget.
+ * Swal.................Specific styles for Sweet Alert addon.
+ * Safari Fixes.........Specific styles for Safari Browser.
+ *
+ * EMBEDED ADDONS
+ * Lite Youtube Embed...Specific styles for lite-youtube-embed addon.
+ * Swiper...............Specific styles for swiper slider addon.
+ * MMenu................Specific styles for mmenu addon.
+ *
+*/
+
+@import './01-settings/tailwind';
+@import './01-settings/fonts';
+@import './01-settings/global';
+@import './01-settings/breakpoints';
+
+@import './02-generic/reset';
+@import './02-generic/common';
+@import './02-generic/tooltip';
+@import './02-generic/animations';
+@import './02-generic/lazyload';
+@import './02-generic/rtl';
+@import './02-generic/ltr';
+@import './02-generic/mixins';
+
+@import './03-elements/form';
+@import './03-elements/buttons';
+@import './03-elements/radio';
+@import './03-elements/radio-images';
+@import './03-elements/product-card';
+@import './03-elements/testimonials';
+
+@import './04-components/header';
+@import './04-components/footer';
+@import './04-components/menus';
+@import './04-components/user-menu';
+@import './04-components/user-pages';
+@import './04-components/home-blocks';
+@import './04-components/slider';
+@import './04-components/product';
+@import './04-components/brands';
+@import './04-components/no-content-placeholder';
+@import './04-components/gifting';
+@import './04-components/loyalty';
+@import './04-components/virtooal';
+@import './04-components/filters';
+@import './04-components/add-product-toast';
+
+@import './05-utilities/chat-bots';
+@import './05-utilities/swal';
+@import './05-utilities/safari-fixes';
+@import './05-utilities/font-customization';
+
+@import 'lite-youtube-embed/src/lite-yt-embed.css';
+@import 'mmenu-light/dist/mmenu-light.css';
+
+/* =========================================
+   RIYAD AL SHARQI — PREMIUM CORPORATE V3
+   ========================================= */
+
+.ras-header {
+  --ras-navy: #14283e;
+  --ras-navy-dark: #0b1929;
+  --ras-utility-bg: var(--ras-surface);
+  --ras-utility-color: var(--ras-navy);
+  --ras-gold: #c49a56;
+  --ras-border: #e8ebef;
+  --ras-surface: #f5f7f9;
+
+  position: relative;
+  z-index: 30;
+  background: #fff;
+}
+
+/* Utility bar */
+.ras-header .ras-utility-bar {
+  background: var(--ras-utility-bg);
+  color: var(--ras-utility-color);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.ras-header .ras-utility-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 42px;
+}
+
+.ras-header .ras-utility-start,
+.ras-header .ras-utility-end {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.ras-header .ras-utility-bar a,
+.ras-header .ras-utility-bar button {
+  color: inherit;
+}
+
+.ras-header .ras-branch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255,255,255,.09);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.ras-header .ras-branch-btn i {
+  color: var(--ras-gold);
+}
+
+/* Main header */
+.ras-header .ras-mainnav {
+  background: #fff;
+  box-shadow: 0 4px 22px rgba(14,32,52,.055);
+}
+
+.ras-header .ras-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  min-height: 94px;
+}
+
+.ras-header .ras-brand-group {
+  display: flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-width: 0;
+  gap: 14px;
+}
+
+.ras-header .ras-brand {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  gap: 14px;
+  min-width: 0;
+}
+
+.ras-header .ras-brand img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 170px;
+  max-height: 66px;
+  object-fit: contain;
+}
+
+/* Search */
+.ras-header .ras-search {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ras-header .ras-search salla-search {
+  display: block;
+  width: 100%;
+}
+
+.ras-header .ras-search input {
+  background: var(--ras-surface);
+  border: 1px solid var(--ras-border);
+  border-radius: 10px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.ras-header .ras-search input:focus {
+  border-color: var(--ras-gold);
+  box-shadow: 0 0 0 3px rgba(196,154,86,.12);
+  outline: none;
+}
+
+/* Account & cart */
+.ras-header .ras-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  margin-inline-start: auto;
+  flex-shrink: 0;
+}
+
+.ras-header .ras-account,
+.ras-header .ras-cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 42px;
+}
+
+.ras-header .ras-cart .header-btn__icon {
+  color: var(--ras-navy);
+  font-size: 24px;
+}
+
+/* Categories */
+.ras-header .ras-category-row {
+  border-top: 1px solid var(--ras-border);
+  min-height: 52px;
+}
+
+.ras-header .ras-category-content {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+}
+
+.ras-header .ras-category-content custom-main-menu {
+  display: block;
+  width: 100%;
+}
+
+.ras-header .ras-category-row a {
+  transition: color .2s ease;
+}
+
+.ras-header .ras-category-row a:hover {
+  color: var(--ras-gold);
+}
+
+/* Mobile and tablet */
+@media (max-width: 1023px) {
+  .ras-header .ras-utility-inner {
+    min-height: 36px;
+    gap: 8px;
+  }
+
+  .ras-header .ras-utility-start {
+    gap: 8px;
+  }
+
+  .ras-header .ras-main-row {
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 0;
+    padding: 12px 0;
+  }
+
+  .ras-header .ras-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    color: var(--ras-navy);
+  }
+
+  .ras-header .ras-brand img {
+    max-width: 125px;
+    max-height: 50px;
+  }
+
+  .ras-header .ras-actions {
+    margin-inline-start: auto;
+    gap: 10px;
+  }
+
+  .ras-header .ras-search {
+    order: 3;
+    flex: 0 0 100%;
+    max-width: none;
+  }
+
+  .ras-header .ras-category-row {
+    display: none;
+  }
+
+  .ras-header .ras-utility-end {
+    margin-inline-start: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .ras-header .ras-brand img {
+    max-width: 110px;
+    max-height: 46px;
+  }
+
+  .ras-header .ras-main-row {
+    gap: 8px;
+  }
+
+  .ras-header .ras-utility-inner {
+    flex-wrap: wrap;
+  }
+
+  .ras-header .ras-utility-start {
+    flex-wrap: wrap;
+  }
+
+  .ras-header .ras-actions {
+    gap: 8px;
+  }
+}
+
+.topnav-is-dark .ras-header {
+  --ras-utility-bg: var(--ras-navy-dark);
+  --ras-utility-color: #fff;
+}
+
+.ras-header .ras-brand-text {
+  min-width: 0;
+}
+
+.ras-header .ras-brand-text strong {
+  display: block;
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--ras-navy);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.ras-header .ras-category-content custom-main-menu {
+  min-height: 52px;
+}
+
+@media (min-width: 1024px) {
+  .ras-header .ras-category-content .main-menu {
+    margin: 0;
+    padding: 0;
+    min-height: 52px;
+  }
+
+  .ras-header .ras-category-content .main-menu > .root-level {
+    flex-shrink: 0;
+  }
+
+  .ras-header .ras-category-content .main-menu > .root-level > a {
+    padding-block: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ras-header .ras-brand-group {
+    flex: 1 1 0;
+    gap: 7px;
+  }
+
+  .ras-header .ras-brand {
+    gap: 7px;
+  }
+
+  .ras-header .ras-brand img {
+    max-width: 64px;
+    flex-shrink: 0;
+  }
+
+  .ras-header .ras-brand-text strong {
+    font-size: 15px;
+  }
+}
+
+@import './04-components/ras-storefront';

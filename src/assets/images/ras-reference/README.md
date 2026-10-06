@@ -1,0 +1,1 @@
+Temporary crops from the merchant-supplied design-reference.png. Crops exclude interface headings/buttons. Printed brand marks within photographed merchandise remain part of the artwork. Replace through Salla settings; original image resolution limits sharpness.
