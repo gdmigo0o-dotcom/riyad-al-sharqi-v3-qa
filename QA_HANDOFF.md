@@ -99,3 +99,15 @@ npm run production
 ## Recovery
 
 Verified source can be recovered from e52a8432a9e71bfec3ddb840aee54c68ebf20eb6 into a new isolated checkout without modifying the current/original project. Preview snapshots remain unpublished. Do not force-push or perform destructive resets. Screenshots are local evidence outside the Git repository; retain the outputs directory.
+
+## Resume update — 2026-10-08
+
+- Read this handoff directly from private GitHub; matched local bytes. Local/remote main both matched d693480a5104b63bfd36c6737c3b655dedcce0ac; working tree clean at resume.
+- Corrected QA support_url to the QA repository issues page; original repository untouched. No appearance/source functionality changed.
+- Build copy package.json metadata now matches candidate; dependency versions/scripts unchanged.
+- See QA_LAUNCH_READINESS.md for concrete launch gates and customization setting IDs.
+- Browser availability: Chrome extension was not connected; available in-app browser opens Salla login. Live QA theme/draft status could not be reverified without user authentication. Existing draft 1112074893 remains the last verified snapshot, not a new verification claim.
+- Process inventory unavailable: pgrep reported sysmond service unavailable. No Salla/watch process was started. Do not claim independently verified absence of external watchers.
+- Prior AR/EN visual evidence retained; completed layout checks were not repeated unnecessarily.
+- After metadata correction, 30/30 tests passed and production build exited 0 with the same nine warnings. All generated public artifacts match the candidate byte for byte; no generated files required a new commit.
+- Updated commit is the enclosing commit of this document (`git log -1 --format=%H -- QA_HANDOFF.md`); verify remote main before resume.
