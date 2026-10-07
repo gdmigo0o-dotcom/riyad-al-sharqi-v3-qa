@@ -127,6 +127,7 @@
                 show-header
                 show-trigger>
               </salla-user-menu>
+              <span class="ras-action-label">{{ trans('blocks.ras.account') }}</span>
             </div>
 
             <a class="ras-wishlist" href="{{ link('account/wishlist') }}" aria-label="{{ trans('blocks.ras.wishlist') }}">
@@ -139,6 +140,7 @@
                 data-testid="store-header-cart">
                 <svg slot="icon" class="header-btn__icon ras-icon" aria-hidden="true"><use href="{{ 'images/ras-icons.svg'|asset }}#cart"></use></svg>
               </salla-cart-summary>
+              <span class="ras-action-label">{{ trans('blocks.header.cart') }}</span>
             </div>
 
           </div>

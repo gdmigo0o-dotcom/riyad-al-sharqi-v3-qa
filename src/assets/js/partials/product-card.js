@@ -35,6 +35,14 @@ class ProductCard extends HTMLElement {
       this.render()
   }
 
+  wishlistLabel() {
+    const key = 'blocks.ras.toggle_wishlist';
+    const translated = salla.lang.get(key);
+    return translated && translated !== key
+      ? translated
+      : document.body.dataset.rasWishlistLabel || salla.lang.get('blocks.ras.wishlist');
+  }
+
   initCircleBar() {
     let qty = this.product.quantity,
       total = this.product.quantity > 100 ? this.product.quantity * 2 : 100,
@@ -202,7 +210,7 @@ class ProductCard extends HTMLElement {
               fill="outline"
               color="light"
               name="product-name-${this.product.id}"
-              aria-label="${this.escapeHTML(salla.lang.get('blocks.ras.toggle_wishlist'))}"
+              aria-label="${this.escapeHTML(this.wishlistLabel())}"
               class="s-product-card-wishlist-btn animated ${this.isInWishlist ? 's-product-card-wishlist-added pulse-anime' : 'not-added un-favorited'}"
               onclick="salla.wishlist.toggle(${this.product.id})"
               data-id="${this.product.id}">
@@ -285,7 +293,7 @@ class ProductCard extends HTMLElement {
                   fill="outline" 
                   color="light" 
                   id="card-wishlist-btn-${this.product.id}-horizontal"
-                  aria-label="${this.escapeHTML(salla.lang.get('blocks.ras.toggle_wishlist'))}"
+                  aria-label="${this.escapeHTML(this.wishlistLabel())}"
                   class="s-product-card-wishlist-btn animated ${this.isInWishlist ? 's-product-card-wishlist-added pulse-anime' : 'not-added un-favorited'}"
                   onclick="salla.wishlist.toggle(${this.product.id})"
                   data-id="${this.product.id}">
