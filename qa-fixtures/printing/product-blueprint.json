@@ -1,0 +1,76 @@
+{
+  "status": "local-preparation-only",
+  "remote_resources_created": false,
+  "product": {
+    "sku": "QA-PRINT-CARD-001",
+    "name": {
+      "ar": "اختبار فقط — بطاقات أعمال",
+      "en": "QA ONLY — Business Cards"
+    },
+    "published": false,
+    "currency": "SAR",
+    "base_price": 50,
+    "options": [
+      {
+        "name": {
+          "ar": "الكمية المطبوعة",
+          "en": "Print quantity"
+        },
+        "required": true,
+        "values": [
+          {
+            "value": 100,
+            "test_price": 50
+          },
+          {
+            "value": 250,
+            "test_price": 90
+          },
+          {
+            "value": 500,
+            "test_price": 150
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "التشطيب",
+          "en": "Finish"
+        },
+        "required": true,
+        "values": [
+          {
+            "value": "standard",
+            "test_surcharge": 0
+          },
+          {
+            "value": "matte",
+            "test_surcharge": 10
+          }
+        ]
+      },
+      {
+        "name": {
+          "ar": "ملف التصميم",
+          "en": "Artwork file"
+        },
+        "required": true,
+        "type": "native-file-upload",
+        "desired_types": [
+          "application/pdf",
+          "image/png"
+        ],
+        "desired_max_bytes": 5242880
+      }
+    ]
+  },
+  "expected_checks": [
+    "missing required artwork blocks addition",
+    "100 standard = SAR50",
+    "250 matte = SAR100",
+    "quantity2 of 250 matte = SAR200",
+    "attachment and options survive cart reload",
+    "reject unsupported text and oversized file"
+  ],
+  "warning": "Blueprint, not a Salla API payload. Test prices only; not for sale. Validate native upload limits in isolated demo before creating product."
+}

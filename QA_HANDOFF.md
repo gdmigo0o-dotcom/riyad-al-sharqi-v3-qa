@@ -115,3 +115,7 @@ Verified source can be recovered from e52a8432a9e71bfec3ddb840aee54c68ebf20eb6 i
 ## Commerce resume checkpoint — 2026-10-08
 
 See QA_COMMERCE_AUDIT.md and QA_CATALOG_PROPOSAL.md. Native guest login/wishlist gating and option/cart addition tested; test cart cleaned. Quantity UI hydration discrepancy needs follow-up. Partners remains signed out. No settings saves, uploads, checkout, orders, publication or source fixes. Evidence screenshots are now in the QA repository.
+
+## Phase 1 guest QA checkpoint — 2026-10-08
+
+See QA_PHASE1_RESULTS.md. Settled cart quantity2/SAR348/XL persists across reload; decrease1/SAR174 works; test cart cleaned. Required option validation passed; XS/XL same174. Local printing fixture prepared, not created remotely. Search browser typing, absent demo filters, native discounted-price ordering, upload/tier fixture, authentication, sandbox checkout and safe settings persistence remain blocked as documented. Automated tests30/30 pass; no source fixes.
