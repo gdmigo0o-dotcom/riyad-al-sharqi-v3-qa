@@ -414,3 +414,10 @@
     .ras-action-label { display: none; }
   }
 }
+
+/* Merchant descriptions may contain long identifiers or unbroken text. */
+.ras-storefront .container--product-details {
+  .main-content { min-inline-size: 0; }
+  .product__description { overflow-wrap: anywhere; }
+  .product__description article { max-inline-size: 100%; }
+}
