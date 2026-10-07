@@ -111,3 +111,7 @@ Verified source can be recovered from e52a8432a9e71bfec3ddb840aee54c68ebf20eb6 i
 - Prior AR/EN visual evidence retained; completed layout checks were not repeated unnecessarily.
 - After metadata correction, 30/30 tests passed and production build exited 0 with the same nine warnings. All generated public artifacts match the candidate byte for byte; no generated files required a new commit.
 - Updated commit is the enclosing commit of this document (`git log -1 --format=%H -- QA_HANDOFF.md`); verify remote main before resume.
+
+## Commerce resume checkpoint — 2026-10-08
+
+See QA_COMMERCE_AUDIT.md and QA_CATALOG_PROPOSAL.md. Native guest login/wishlist gating and option/cart addition tested; test cart cleaned. Quantity UI hydration discrepancy needs follow-up. Partners remains signed out. No settings saves, uploads, checkout, orders, publication or source fixes. Evidence screenshots are now in the QA repository.
