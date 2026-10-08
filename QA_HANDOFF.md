@@ -131,3 +131,6 @@ See phase3/PROGRESS.md. Merchant demo 981304510 verified; 0 products and 0 categ
 ## Authenticated final readiness checkpoint — 2026-10-08
 
 See phase3/FINAL_QA_REPORT.md. QA 1831698089 verified under development/publication record 0; draft1112074893 explicitly unpublished. Payment activation blocked by unverified merchant, all listed carriers disabled, no policy pages. Customization controls load; safe save scope/persistence still unresolved. No remote writes or source changes. Product creation/pricing skipped per owner.
+
+## Theme-only final checkpoint
+See THEME_DELIVERY.md. Final 31/31 tests and production build pass. Optional slider inherited default removed. Partners still development/publication record0/private; not certified installable. Store/catalog work stopped. Safe remote customization persistence and release prerequisites remain unresolved.

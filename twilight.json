@@ -1296,11 +1296,11 @@
                 {
                     "type": "string",
                     "icon": "sicon-image",
-                    "value": "https://cdn.salla.sa/form-builder/D7bG3pgSit43TheOejBOZV7LIfG1y1Cj0hWLmgIh.jpg",
+                    "value": null,
                     "label": "صورة الخلفية",
                     "id": "background",
                     "format": "image",
-                    "required": true,
+                    "required": false,
                     "placeholder": null,
                     "description": "* المقاس المناسب للصورة هو 1233×500 بكسل",
                     "settings": {

@@ -21,3 +21,5 @@ test('Product wishlist label falls back to translated Twig text when Salla retur
   const card=new c.Card();assert.equal(card.wishlistLabel(),c.document.body.dataset.rasWishlistLabel);
   translation='Add to or remove from wishlist';assert.equal(card.wishlistLabel(),translation);
 });
+
+test('Optional product-slider artwork defaults to a bundled printing asset',()=>{const config=JSON.parse(read('twilight.json'));const component=config.components.find(c=>c.path==='home.slider-products-with-header');const background=component.fields.find(f=>f.id==='background');assert.equal(background.value,null);assert.equal(background.required,false);const template=read('src/views/components/home/slider-products-with-header.twig');assert.match(template,/component.background\|default\('images\/ras-reference\/hero-artwork.png'\|asset\)/);assert.ok(fs.existsSync(path.join(root,'src/assets/images/ras-reference/hero-artwork.png')));});
