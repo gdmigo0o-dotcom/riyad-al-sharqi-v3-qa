@@ -127,3 +127,7 @@ Five bilingual printing drafts/categories/options and marked SVG placeholders pr
 ## Phase 3 checkpoint — 2026-10-08
 
 See phase3/PROGRESS.md. Merchant demo 981304510 verified; 0 products and 0 categories created. Required blank price blocks native product creation; category hidden visibility unavailable in observed dialog. Owner pricing work permanently skipped; no further price approval request. No source/theme/store changes. Obtain documentation commit using git rev-parse HEAD.
+
+## Authenticated final readiness checkpoint — 2026-10-08
+
+See phase3/FINAL_QA_REPORT.md. QA 1831698089 verified under development/publication record 0; draft1112074893 explicitly unpublished. Payment activation blocked by unverified merchant, all listed carriers disabled, no policy pages. Customization controls load; safe save scope/persistence still unresolved. No remote writes or source changes. Product creation/pricing skipped per owner.
