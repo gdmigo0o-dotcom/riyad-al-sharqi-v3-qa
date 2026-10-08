@@ -1,0 +1,104 @@
+{
+  "slug": "banners",
+  "status": "prepared-not-uploaded",
+  "name": {
+    "ar": "بنرات إعلانية",
+    "en": "Advertising Banners"
+  },
+  "description": {
+    "ar": "بنرات مخصصة للفعاليات والواجهات والعروض. أدخل الأبعاد وحدد الاستخدام وأرفق التصميم؛ تُراجع الخامة والتشطيب والتثبيت والشحن قبل اعتماد السعر والتنفيذ.",
+    "en": "Custom banners for events, storefronts and promotions. Specify dimensions and intended use and attach artwork; material, finishing, installation and shipping are reviewed before price and production approval."
+  },
+  "category": {
+    "ar": "البنرات واللوحات",
+    "en": "Banners & Signage"
+  },
+  "price": null,
+  "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+  "currency": "SAR",
+  "tax_treatment": null,
+  "sku": null,
+  "published": false,
+  "temporary_image": "phase2/placeholders/banners.svg",
+  "options": [
+    {
+      "name": {
+        "ar": "الأبعاد",
+        "en": "Dimensions"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "عرض وارتفاع مخصصان — يحتاج مراجعة",
+          "en": "Custom width and height — review required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الاستخدام",
+        "en": "Use"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "داخلي",
+          "en": "Indoor"
+        },
+        {
+          "ar": "خارجي — يحتاج اعتماد الخامة",
+          "en": "Outdoor — material approval required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "التشطيب",
+        "en": "Finish"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "بدون حلقات",
+          "en": "Without eyelets"
+        },
+        {
+          "ar": "حلقات — يحتاج اعتماد",
+          "en": "Eyelets — approval required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الكمية",
+        "en": "Quantity"
+      },
+      "required": true,
+      "values": null,
+      "approval_required": true,
+      "note": "Owner must approve minimum quantity and tiers."
+    },
+    {
+      "name": {
+        "ar": "ملف التصميم",
+        "en": "Artwork file"
+      },
+      "type": "native-file-upload",
+      "required": true,
+      "allowed_types": null,
+      "max_size": null,
+      "approval_required": true,
+      "note": "Verify native Salla support and production requirements before setting limits."
+    }
+  ],
+  "turnaround": null,
+  "shipping": null,
+  "inventory_or_capacity": null,
+  "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+}

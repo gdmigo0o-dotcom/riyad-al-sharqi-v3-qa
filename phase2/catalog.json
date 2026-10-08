@@ -1,0 +1,563 @@
+{
+  "products": [
+    {
+      "slug": "business-cards",
+      "status": "prepared-not-uploaded",
+      "name": {
+        "ar": "بطاقات أعمال",
+        "en": "Business Cards"
+      },
+      "description": {
+        "ar": "بطاقات أعمال مخصصة لعرض هوية نشاطك وبيانات التواصل. اختر خيارات الطباعة وأرفق التصميم؛ تُعتمد الخامة والتشطيب والكمية وموعد التنفيذ قبل تأكيد الطلب.",
+        "en": "Custom business cards for your brand and contact details. Select printing options and attach artwork; material, finishing, quantity and turnaround must be confirmed before order acceptance."
+      },
+      "category": {
+        "ar": "المطبوعات التجارية",
+        "en": "Commercial Printing"
+      },
+      "price": null,
+      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "currency": "SAR",
+      "tax_treatment": null,
+      "sku": null,
+      "published": false,
+      "temporary_image": "phase2/placeholders/business-cards.svg",
+      "options": [
+        {
+          "name": {
+            "ar": "المقاس",
+            "en": "Size"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "قياسي — يحتاج اعتماد",
+              "en": "Standard — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "ورق مقوّى — يحتاج اعتماد",
+              "en": "Card stock — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "أوجه الطباعة",
+            "en": "Print sides"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "وجه واحد",
+              "en": "Single-sided"
+            },
+            {
+              "ar": "وجهان",
+              "en": "Double-sided"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "التشطيب",
+            "en": "Finish"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "بدون تغليف",
+              "en": "Unlaminated"
+            },
+            {
+              "ar": "مطفي",
+              "en": "Matte"
+            },
+            {
+              "ar": "لامع",
+              "en": "Gloss"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الكمية",
+            "en": "Quantity"
+          },
+          "required": true,
+          "values": null,
+          "approval_required": true,
+          "note": "Owner must approve minimum quantity and tiers."
+        },
+        {
+          "name": {
+            "ar": "ملف التصميم",
+            "en": "Artwork file"
+          },
+          "type": "native-file-upload",
+          "required": true,
+          "allowed_types": null,
+          "max_size": null,
+          "approval_required": true,
+          "note": "Verify native Salla support and production requirements before setting limits."
+        }
+      ],
+      "turnaround": null,
+      "shipping": null,
+      "inventory_or_capacity": null,
+      "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+    },
+    {
+      "slug": "flyers",
+      "status": "prepared-not-uploaded",
+      "name": {
+        "ar": "فلايرات دعائية",
+        "en": "Flyers"
+      },
+      "description": {
+        "ar": "فلايرات مخصصة للترويج للعروض والخدمات والفعاليات. أرفق التصميم وحدد المقاس والكمية وأوجه الطباعة؛ تُراجع المواصفات والسعر وموعد التنفيذ قبل تأكيد الطلب.",
+        "en": "Custom flyers for offers, services and events. Attach artwork and choose size, quantity and print sides; specifications, price and turnaround are reviewed before order acceptance."
+      },
+      "category": {
+        "ar": "المطبوعات التجارية",
+        "en": "Commercial Printing"
+      },
+      "price": null,
+      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "currency": "SAR",
+      "tax_treatment": null,
+      "sku": null,
+      "published": false,
+      "temporary_image": "phase2/placeholders/flyers.svg",
+      "options": [
+        {
+          "name": {
+            "ar": "المقاس",
+            "en": "Size"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "A5 — مقترح",
+              "en": "A5 — proposed"
+            },
+            {
+              "ar": "A6 — مقترح",
+              "en": "A6 — proposed"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "ورق — يحتاج اعتماد",
+              "en": "Paper — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "أوجه الطباعة",
+            "en": "Print sides"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "وجه واحد",
+              "en": "Single-sided"
+            },
+            {
+              "ar": "وجهان",
+              "en": "Double-sided"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الكمية",
+            "en": "Quantity"
+          },
+          "required": true,
+          "values": null,
+          "approval_required": true,
+          "note": "Owner must approve minimum quantity and tiers."
+        },
+        {
+          "name": {
+            "ar": "ملف التصميم",
+            "en": "Artwork file"
+          },
+          "type": "native-file-upload",
+          "required": true,
+          "allowed_types": null,
+          "max_size": null,
+          "approval_required": true,
+          "note": "Verify native Salla support and production requirements before setting limits."
+        }
+      ],
+      "turnaround": null,
+      "shipping": null,
+      "inventory_or_capacity": null,
+      "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+    },
+    {
+      "slug": "stickers",
+      "status": "prepared-not-uploaded",
+      "name": {
+        "ar": "ملصقات واستيكرات مخصصة",
+        "en": "Custom Stickers"
+      },
+      "description": {
+        "ar": "ملصقات مخصصة للمنتجات والتغليف والعلامات التجارية. حدد المقاس والشكل والخامة وأرفق التصميم؛ تُعتمد قابلية الاستخدام ونوع اللاصق والسعر قبل تأكيد الطلب.",
+        "en": "Custom labels for products, packaging and branding. Choose size, shape and material and attach artwork; intended use, adhesive and price must be approved before order acceptance."
+      },
+      "category": {
+        "ar": "الملصقات والاستيكرات",
+        "en": "Stickers & Labels"
+      },
+      "price": null,
+      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "currency": "SAR",
+      "tax_treatment": null,
+      "sku": null,
+      "published": false,
+      "temporary_image": "phase2/placeholders/stickers.svg",
+      "options": [
+        {
+          "name": {
+            "ar": "المقاس",
+            "en": "Size"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "مقاس مخصص — يحتاج مراجعة",
+              "en": "Custom size — review required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الشكل",
+            "en": "Shape"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "مستطيل",
+              "en": "Rectangle"
+            },
+            {
+              "ar": "دائري",
+              "en": "Round"
+            },
+            {
+              "ar": "قص حسب الشكل",
+              "en": "Die-cut"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "ورقي — مقترح",
+              "en": "Paper — proposed"
+            },
+            {
+              "ar": "فينيل — مقترح",
+              "en": "Vinyl — proposed"
+            },
+            {
+              "ar": "شفاف — مقترح",
+              "en": "Clear — proposed"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الكمية",
+            "en": "Quantity"
+          },
+          "required": true,
+          "values": null,
+          "approval_required": true,
+          "note": "Owner must approve minimum quantity and tiers."
+        },
+        {
+          "name": {
+            "ar": "ملف التصميم",
+            "en": "Artwork file"
+          },
+          "type": "native-file-upload",
+          "required": true,
+          "allowed_types": null,
+          "max_size": null,
+          "approval_required": true,
+          "note": "Verify native Salla support and production requirements before setting limits."
+        }
+      ],
+      "turnaround": null,
+      "shipping": null,
+      "inventory_or_capacity": null,
+      "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+    },
+    {
+      "slug": "banners",
+      "status": "prepared-not-uploaded",
+      "name": {
+        "ar": "بنرات إعلانية",
+        "en": "Advertising Banners"
+      },
+      "description": {
+        "ar": "بنرات مخصصة للفعاليات والواجهات والعروض. أدخل الأبعاد وحدد الاستخدام وأرفق التصميم؛ تُراجع الخامة والتشطيب والتثبيت والشحن قبل اعتماد السعر والتنفيذ.",
+        "en": "Custom banners for events, storefronts and promotions. Specify dimensions and intended use and attach artwork; material, finishing, installation and shipping are reviewed before price and production approval."
+      },
+      "category": {
+        "ar": "البنرات واللوحات",
+        "en": "Banners & Signage"
+      },
+      "price": null,
+      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "currency": "SAR",
+      "tax_treatment": null,
+      "sku": null,
+      "published": false,
+      "temporary_image": "phase2/placeholders/banners.svg",
+      "options": [
+        {
+          "name": {
+            "ar": "الأبعاد",
+            "en": "Dimensions"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "عرض وارتفاع مخصصان — يحتاج مراجعة",
+              "en": "Custom width and height — review required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الاستخدام",
+            "en": "Use"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "داخلي",
+              "en": "Indoor"
+            },
+            {
+              "ar": "خارجي — يحتاج اعتماد الخامة",
+              "en": "Outdoor — material approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "التشطيب",
+            "en": "Finish"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "بدون حلقات",
+              "en": "Without eyelets"
+            },
+            {
+              "ar": "حلقات — يحتاج اعتماد",
+              "en": "Eyelets — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الكمية",
+            "en": "Quantity"
+          },
+          "required": true,
+          "values": null,
+          "approval_required": true,
+          "note": "Owner must approve minimum quantity and tiers."
+        },
+        {
+          "name": {
+            "ar": "ملف التصميم",
+            "en": "Artwork file"
+          },
+          "type": "native-file-upload",
+          "required": true,
+          "allowed_types": null,
+          "max_size": null,
+          "approval_required": true,
+          "note": "Verify native Salla support and production requirements before setting limits."
+        }
+      ],
+      "turnaround": null,
+      "shipping": null,
+      "inventory_or_capacity": null,
+      "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+    },
+    {
+      "slug": "custom-boxes",
+      "status": "prepared-not-uploaded",
+      "name": {
+        "ar": "علب تغليف مخصصة",
+        "en": "Custom Boxes"
+      },
+      "description": {
+        "ar": "علب مخصصة للمنتجات والهدايا بهوية نشاطك. حدد نوع العلبة والأبعاد والكمية وأرفق التصميم أو مخطط القص؛ تُراجع الخامة والمقاسات واعتماد التصميم قبل التسعير والتنفيذ.",
+        "en": "Custom branded boxes for products and gifts. Specify box style, dimensions and quantity and attach artwork or a dieline; material, sizing and proof approval are reviewed before pricing and production."
+      },
+      "category": {
+        "ar": "التغليف والعلب",
+        "en": "Packaging & Boxes"
+      },
+      "price": null,
+      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "currency": "SAR",
+      "tax_treatment": null,
+      "sku": null,
+      "published": false,
+      "temporary_image": "phase2/placeholders/custom-boxes.svg",
+      "options": [
+        {
+          "name": {
+            "ar": "نوع العلبة",
+            "en": "Box style"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "علبة منتج — يحتاج اعتماد",
+              "en": "Product box — approval required"
+            },
+            {
+              "ar": "علبة هدية — يحتاج اعتماد",
+              "en": "Gift box — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الأبعاد",
+            "en": "Dimensions"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "طول × عرض × ارتفاع — يحتاج مراجعة",
+              "en": "Length × width × height — review required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "كرتون — يحتاج اعتماد",
+              "en": "Board — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "التشطيب",
+            "en": "Finish"
+          },
+          "required": true,
+          "values": [
+            {
+              "ar": "قياسي — يحتاج اعتماد",
+              "en": "Standard — approval required"
+            }
+          ],
+          "approval_required": true,
+          "price_adjustments": null
+        },
+        {
+          "name": {
+            "ar": "الكمية",
+            "en": "Quantity"
+          },
+          "required": true,
+          "values": null,
+          "approval_required": true,
+          "note": "Owner must approve minimum quantity and tiers."
+        },
+        {
+          "name": {
+            "ar": "ملف التصميم",
+            "en": "Artwork file"
+          },
+          "type": "native-file-upload",
+          "required": true,
+          "allowed_types": null,
+          "max_size": null,
+          "approval_required": true,
+          "note": "Verify native Salla support and production requirements before setting limits."
+        }
+      ],
+      "turnaround": null,
+      "shipping": null,
+      "inventory_or_capacity": null,
+      "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+    }
+  ],
+  "remote_changes": false
+}

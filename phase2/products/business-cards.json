@@ -1,0 +1,123 @@
+{
+  "slug": "business-cards",
+  "status": "prepared-not-uploaded",
+  "name": {
+    "ar": "بطاقات أعمال",
+    "en": "Business Cards"
+  },
+  "description": {
+    "ar": "بطاقات أعمال مخصصة لعرض هوية نشاطك وبيانات التواصل. اختر خيارات الطباعة وأرفق التصميم؛ تُعتمد الخامة والتشطيب والكمية وموعد التنفيذ قبل تأكيد الطلب.",
+    "en": "Custom business cards for your brand and contact details. Select printing options and attach artwork; material, finishing, quantity and turnaround must be confirmed before order acceptance."
+  },
+  "category": {
+    "ar": "المطبوعات التجارية",
+    "en": "Commercial Printing"
+  },
+  "price": null,
+  "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+  "currency": "SAR",
+  "tax_treatment": null,
+  "sku": null,
+  "published": false,
+  "temporary_image": "phase2/placeholders/business-cards.svg",
+  "options": [
+    {
+      "name": {
+        "ar": "المقاس",
+        "en": "Size"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "قياسي — يحتاج اعتماد",
+          "en": "Standard — approval required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الخامة",
+        "en": "Material"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "ورق مقوّى — يحتاج اعتماد",
+          "en": "Card stock — approval required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "أوجه الطباعة",
+        "en": "Print sides"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "وجه واحد",
+          "en": "Single-sided"
+        },
+        {
+          "ar": "وجهان",
+          "en": "Double-sided"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "التشطيب",
+        "en": "Finish"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "بدون تغليف",
+          "en": "Unlaminated"
+        },
+        {
+          "ar": "مطفي",
+          "en": "Matte"
+        },
+        {
+          "ar": "لامع",
+          "en": "Gloss"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الكمية",
+        "en": "Quantity"
+      },
+      "required": true,
+      "values": null,
+      "approval_required": true,
+      "note": "Owner must approve minimum quantity and tiers."
+    },
+    {
+      "name": {
+        "ar": "ملف التصميم",
+        "en": "Artwork file"
+      },
+      "type": "native-file-upload",
+      "required": true,
+      "allowed_types": null,
+      "max_size": null,
+      "approval_required": true,
+      "note": "Verify native Salla support and production requirements before setting limits."
+    }
+  ],
+  "turnaround": null,
+  "shipping": null,
+  "inventory_or_capacity": null,
+  "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "stickers",
+  "status": "prepared-not-uploaded",
+  "name": {
+    "ar": "ملصقات واستيكرات مخصصة",
+    "en": "Custom Stickers"
+  },
+  "description": {
+    "ar": "ملصقات مخصصة للمنتجات والتغليف والعلامات التجارية. حدد المقاس والشكل والخامة وأرفق التصميم؛ تُعتمد قابلية الاستخدام ونوع اللاصق والسعر قبل تأكيد الطلب.",
+    "en": "Custom labels for products, packaging and branding. Choose size, shape and material and attach artwork; intended use, adhesive and price must be approved before order acceptance."
+  },
+  "category": {
+    "ar": "الملصقات والاستيكرات",
+    "en": "Stickers & Labels"
+  },
+  "price": null,
+  "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+  "currency": "SAR",
+  "tax_treatment": null,
+  "sku": null,
+  "published": false,
+  "temporary_image": "phase2/placeholders/stickers.svg",
+  "options": [
+    {
+      "name": {
+        "ar": "المقاس",
+        "en": "Size"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "مقاس مخصص — يحتاج مراجعة",
+          "en": "Custom size — review required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الشكل",
+        "en": "Shape"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "مستطيل",
+          "en": "Rectangle"
+        },
+        {
+          "ar": "دائري",
+          "en": "Round"
+        },
+        {
+          "ar": "قص حسب الشكل",
+          "en": "Die-cut"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الخامة",
+        "en": "Material"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "ورقي — مقترح",
+          "en": "Paper — proposed"
+        },
+        {
+          "ar": "فينيل — مقترح",
+          "en": "Vinyl — proposed"
+        },
+        {
+          "ar": "شفاف — مقترح",
+          "en": "Clear — proposed"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الكمية",
+        "en": "Quantity"
+      },
+      "required": true,
+      "values": null,
+      "approval_required": true,
+      "note": "Owner must approve minimum quantity and tiers."
+    },
+    {
+      "name": {
+        "ar": "ملف التصميم",
+        "en": "Artwork file"
+      },
+      "type": "native-file-upload",
+      "required": true,
+      "allowed_types": null,
+      "max_size": null,
+      "approval_required": true,
+      "note": "Verify native Salla support and production requirements before setting limits."
+    }
+  ],
+  "turnaround": null,
+  "shipping": null,
+  "inventory_or_capacity": null,
+  "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+}

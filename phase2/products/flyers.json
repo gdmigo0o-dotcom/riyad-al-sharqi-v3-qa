@@ -1,0 +1,104 @@
+{
+  "slug": "flyers",
+  "status": "prepared-not-uploaded",
+  "name": {
+    "ar": "فلايرات دعائية",
+    "en": "Flyers"
+  },
+  "description": {
+    "ar": "فلايرات مخصصة للترويج للعروض والخدمات والفعاليات. أرفق التصميم وحدد المقاس والكمية وأوجه الطباعة؛ تُراجع المواصفات والسعر وموعد التنفيذ قبل تأكيد الطلب.",
+    "en": "Custom flyers for offers, services and events. Attach artwork and choose size, quantity and print sides; specifications, price and turnaround are reviewed before order acceptance."
+  },
+  "category": {
+    "ar": "المطبوعات التجارية",
+    "en": "Commercial Printing"
+  },
+  "price": null,
+  "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+  "currency": "SAR",
+  "tax_treatment": null,
+  "sku": null,
+  "published": false,
+  "temporary_image": "phase2/placeholders/flyers.svg",
+  "options": [
+    {
+      "name": {
+        "ar": "المقاس",
+        "en": "Size"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "A5 — مقترح",
+          "en": "A5 — proposed"
+        },
+        {
+          "ar": "A6 — مقترح",
+          "en": "A6 — proposed"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الخامة",
+        "en": "Material"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "ورق — يحتاج اعتماد",
+          "en": "Paper — approval required"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "أوجه الطباعة",
+        "en": "Print sides"
+      },
+      "required": true,
+      "values": [
+        {
+          "ar": "وجه واحد",
+          "en": "Single-sided"
+        },
+        {
+          "ar": "وجهان",
+          "en": "Double-sided"
+        }
+      ],
+      "approval_required": true,
+      "price_adjustments": null
+    },
+    {
+      "name": {
+        "ar": "الكمية",
+        "en": "Quantity"
+      },
+      "required": true,
+      "values": null,
+      "approval_required": true,
+      "note": "Owner must approve minimum quantity and tiers."
+    },
+    {
+      "name": {
+        "ar": "ملف التصميم",
+        "en": "Artwork file"
+      },
+      "type": "native-file-upload",
+      "required": true,
+      "allowed_types": null,
+      "max_size": null,
+      "approval_required": true,
+      "note": "Verify native Salla support and production requirements before setting limits."
+    }
+  ],
+  "turnaround": null,
+  "shipping": null,
+  "inventory_or_capacity": null,
+  "warning": "Draft content and proposed options only. Do not import directly as a Salla API payload or list for sale."
+}

@@ -119,3 +119,7 @@ See QA_COMMERCE_AUDIT.md and QA_CATALOG_PROPOSAL.md. Native guest login/wishlist
 ## Phase 1 guest QA checkpoint — 2026-10-08
 
 See QA_PHASE1_RESULTS.md. Settled cart quantity2/SAR348/XL persists across reload; decrease1/SAR174 works; test cart cleaned. Required option validation passed; XS/XL same174. Local printing fixture prepared, not created remotely. Search browser typing, absent demo filters, native discounted-price ordering, upload/tier fixture, authentication, sandbox checkout and safe settings persistence remain blocked as documented. Automated tests30/30 pass; no source fixes.
+
+## Phase 2 preparation checkpoint — 2026-10-08
+
+Five bilingual printing drafts/categories/options and marked SVG placeholders prepared in phase2/. Prices/adjustments remain null pending approval. See phase2/LAUNCH_APPROVALS.md for payment/shipping/policy/contact audit and exact approvals. No remote product/category/settings writes; no source or approved visual changes; no publication/activation.
