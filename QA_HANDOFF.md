@@ -123,3 +123,7 @@ See QA_PHASE1_RESULTS.md. Settled cart quantity2/SAR348/XL persists across reloa
 ## Phase 2 preparation checkpoint — 2026-10-08
 
 Five bilingual printing drafts/categories/options and marked SVG placeholders prepared in phase2/. Prices/adjustments remain null pending approval. See phase2/LAUNCH_APPROVALS.md for payment/shipping/policy/contact audit and exact approvals. No remote product/category/settings writes; no source or approved visual changes; no publication/activation.
+
+## Phase 3 checkpoint — 2026-10-08
+
+See phase3/PROGRESS.md. Merchant demo 981304510 verified; 0 products and 0 categories created. Required blank price blocks native product creation; category hidden visibility unavailable in observed dialog. Owner pricing work permanently skipped; no further price approval request. No source/theme/store changes. Obtain documentation commit using git rev-parse HEAD.

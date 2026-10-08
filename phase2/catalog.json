@@ -16,7 +16,7 @@
         "en": "Commercial Printing"
       },
       "price": null,
-      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "price_status": "OWNER WILL CONFIGURE MANUALLY IN SALLA — PRICING WORK SKIPPED",
       "currency": "SAR",
       "tax_treatment": null,
       "sku": null,
@@ -139,7 +139,7 @@
         "en": "Commercial Printing"
       },
       "price": null,
-      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "price_status": "OWNER WILL CONFIGURE MANUALLY IN SALLA — PRICING WORK SKIPPED",
       "currency": "SAR",
       "tax_treatment": null,
       "sku": null,
@@ -243,7 +243,7 @@
         "en": "Stickers & Labels"
       },
       "price": null,
-      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "price_status": "OWNER WILL CONFIGURE MANUALLY IN SALLA — PRICING WORK SKIPPED",
       "currency": "SAR",
       "tax_treatment": null,
       "sku": null,
@@ -355,7 +355,7 @@
         "en": "Banners & Signage"
       },
       "price": null,
-      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "price_status": "OWNER WILL CONFIGURE MANUALLY IN SALLA — PRICING WORK SKIPPED",
       "currency": "SAR",
       "tax_treatment": null,
       "sku": null,
@@ -459,7 +459,7 @@
         "en": "Packaging & Boxes"
       },
       "price": null,
-      "price_status": "MISSING — OWNER APPROVAL REQUIRED",
+      "price_status": "OWNER WILL CONFIGURE MANUALLY IN SALLA — PRICING WORK SKIPPED",
       "currency": "SAR",
       "tax_treatment": null,
       "sku": null,

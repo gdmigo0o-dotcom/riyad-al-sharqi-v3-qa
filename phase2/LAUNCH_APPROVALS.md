@@ -6,8 +6,8 @@ Each product has Arabic/English descriptions, category names and proposed native
 
 ## Concise owner decisions needed
 
-1. **Prices/specifications:** approve base prices, option/quantity matrices, minimum quantities, materials/dimensions, lead times, capacity, tax treatment and custom-quote handling. Until approved, do not enable purchase or assign zero as a price.
-2. **Destination:** approve exact store ID and creation of the five unpublished products/categories in an independently isolated environment. Existing demo981304510 shares its catalog with its active storefront; no catalog writes made there. Approve final live catalog transfer separately.
+1. **Owner decision (Phase 3):** skip all pricing work. Owner will configure prices manually in Salla; no further price approval request. Prices and option adjustments remain null. Confirm only production specifications, quantities, materials/dimensions and fulfillment details before launch. Salla’s observed physical-product creation form requires a price; see phase3/PROGRESS.md.
+2. **Destination:** Phase 3 authorizes unpublished creation in the correct account. Merchant demo store 981304510 was verified. No products/categories created: required-price form blocks products; category dialog exposes no hidden/unpublished control. Live catalog transfer remains separately gated.
 3. **Payments/shipping:** confirm payment gateway accounts/methods and sandbox access, shipping areas/carriers/rates/oversize handling, pickup and fulfillment times. Authorize no-charge sandbox transaction only after sandbox isolation verified.
 4. **Policies/contact:** supply business phone/email/address/social links and approve shipping, returns/reprints, privacy, terms and artwork approval pages. Current demo/Salla contacts are not launch-ready.
 5. **Release:** approve final native QA evidence and a specific publication/activation action later. No publication or live setting change is authorized by this preparation.
